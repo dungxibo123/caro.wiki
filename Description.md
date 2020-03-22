@@ -7,3 +7,5 @@ Le Gia Minh
 Nguyen Minh Phuc - mPhncs
 Ngo Trong Duc
 Vo Van Thang
+
+Thank to Mr. Truong Toan Thinh for giving helpful advices during project.
